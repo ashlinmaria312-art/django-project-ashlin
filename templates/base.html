@@ -1,0 +1,32 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Project Creation and Bidding Management System</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<header>
+    <h1>Online Project Creation and Bidding Management System</h1>
+</header>
+
+<nav>
+    <a href="/" {% if request.path == "/" %}class="active"{% endif %}>Home</a>
+
+    <a href="/about/" {% if request.path == "/about/" %}class="active"{% endif %}>About</a>
+
+    <a href="/contact/" {% if request.path == "/contact/" %}class="active"{% endif %}>Contact</a>
+</nav>
+
+<div class="container">
+    {% block content %}
+    {% endblock %}
+</div>
+
+<footer>
+    <p>© 2026 Online Project Creation and Bidding Management System</p>
+</footer>
+
+</body>
+</html>
